@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Syfert provides a free, AI‑enhanced legal research platform offering case law, statutes, and citation checking tools. Users can search U.S. case law, federal and state statutes, and court rules, with AI‑driven query parsing and result ranking. The service includes tools for brief checking, jury selection assistance, and a customizable MCP token for advanced searches, all accessible without registration.
+Syfert provides free access to case law, statutes, and citation checking tools for legal research. The platform aggregates millions of court opinions, statutes, and regulations across U.S. federal and state jurisdictions, offering searchable databases, AI‑assisted queries, and tools for brief checking, jury selection, and legal document preparation. Founded in 2010, Syfert aims to democratize legal information by making comprehensive legal resources openly available to attorneys, scholars, and the public.
 
-**Areas:** LegalTech · AI · Research · Free · OpenSource
+**Areas:** LegalTech · Research · OpenData · AI · Free
 
 ## Syfert on APIs.io
 
@@ -87,31 +87,30 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://syfert.com/)
-- [Documentation](https://syfert.com/about-tool.html)
 - [Terms of service](https://syfert.com/terms)
 - [Privacy policy](https://syfert.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 9.3** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 8.3** — minimal · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 51.8 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 9.5 |
-| Access clarity | 17.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 21.1 |
 
-**Agent readiness 1.1** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -120,7 +119,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -130,11 +129,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/syfert-com/](https://apis.io/providers/syfert-com/).
 
